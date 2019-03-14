@@ -1,11 +1,11 @@
 ### 19-03-07
-### Vad har jag gjort idag?
+#### Vad har jag gjort idag?
 Idag har jag jobbat med olika tags. Framför allt har jag jobbat med divs och sedan olika classer. Jag har gjort klart mitt grid. Jag har också gjort klart så att min div som heter meny funkar. 
-### vilka problem stöte jag på?
+#### vilka problem stöte jag på?
 Jag stöte på problemet att min footer la sig ovan på min main. Jag möte också problemet att min text inte ville centrera sig. Jag fixade det första problemet genom att (med lite hjälp av david) göra om min grid-templet-rows. Jag hade skrivit att den skulle ta upp en viss plats och sedan skrev jag i sjävla classen att den inte skulle göra det. Det andra problemet var enkelt att fixa, då jag endast la knappen före min rubrik som jag centrerat. Alltså de låg i fel årdning i html documentet. 
-### Vad ska jag göra nästa gång? 
+#### Vad ska jag göra nästa gång? 
 Jag ska göra lite ändringar. Jag ska lägga till en nav och där ha en cirkel i mitten. Sedan ska jag istellet för att ha länkarna i headern ska jag lägga dem i menyn. Sedan tror jag att jag ska lägga till bilderna i index. Om jag hinner med mer så är planen att börja på de andra. 
-### Vad ska jag tänka på tills nästa gång?
+#### Vad ska jag tänka på tills nästa gång?
 Strukturen är key. Ha koll på att namnen på mina classer är väll anpassade efter deras syfte. 
 ### 19-03-07
 #### Vad har jag gjort idag?
