@@ -1,3 +1,11 @@
+### 19-03-21
+#### Vad har jag gjort idag?
+Idag har gjort klart min index.html sida. Jag har också gjort klart min layout, som styr utseende för headern. På min index lade jag till en nav då jag sa att jag skulle göra det. Jag valde också att inte lägga till en circel i mitten. Anledningen är att jag inte såg poängen i det. När jag tänkte efter vad min nav skulle ha för funktion så kom jag på att menyn kan ligga där i. Så jag skapade en nav som ligger längs upp ovanpå min header. Sedan gjorde jag den helt transparante och gjorde den faderclassen till min class= "menu". Det jag gjorde för min layout idag var att jag anpassade en bild i ph till lämplig storlek. Idag har jag också gjort klart mina länkar till de andra sidorna. Jag lade de i menyn som omplanerat. Till sist idag försökte jag lägga till en bild i main delen av min meny som planerat. 
+#### vilka problem stöte jag på?
+De problem jag stötte på idag var: min shadow lade sig över hela min sida, bilden i manu main lade sig över hela och JS ville inte funka för de andra sidorna. Problemet med min shadow som kommer fram när man trycker på menu button var att den lade sig också över min menu. Jag löste detta genom att flytta den ur body och lade den i header samt ändrade z-index till större tal, från 10 till 100. Bilden har jag inte hunit ändra helt ännu för att deb ska se bra ut. I alla fall för att fixa bilden skrev jag i menu  background-position-y: 25vh och background-repeat: no-repeat. För att fixa JS så behövde jag lägga menu i min layout. Detta hade jag glömt och därför funkade det bara för min index sida där jag hade lagt menu.
+#### Vad ska jag göra nästa gång? 
+Nästa gång ska jag se till att få klart min web och infos body uppbygnad. 
+#### Vad ska jag tänka på tills nästa gång? 
 ### 19-03-07
 #### Vad har jag gjort idag?
 Idag har jag jobbat med olika tags. Framför allt har jag jobbat med divs och sedan olika classer. Jag har gjort klart mitt grid. Jag har också gjort klart så att min div som heter meny funkar. 
