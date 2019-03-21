@@ -6,6 +6,7 @@ De problem jag stötte på idag var: min shadow lade sig över hela min sida, bi
 #### Vad ska jag göra nästa gång? 
 Nästa gång ska jag se till att få klart min web och infos body uppbygnad. 
 #### Vad ska jag tänka på tills nästa gång? 
+Jag måste tänka hur jag lägger mina classer gentemot sina föräldrar för det förekom flera gånger att detta problemet hände.
 ### 19-03-07
 #### Vad har jag gjort idag?
 Idag har jag jobbat med olika tags. Framför allt har jag jobbat med divs och sedan olika classer. Jag har gjort klart mitt grid. Jag har också gjort klart så att min div som heter meny funkar. 
