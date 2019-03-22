@@ -1,3 +1,7 @@
+### 19-03-22 
+### Vad har jag gjort idag? 
+fixade snabbt mina innerindex lådor.
+finns inget mer att säga
 ### 19-03-21
 #### Vad har jag gjort idag?
 Idag har gjort klart min index.html sida. Jag har också gjort klart min layout, som styr utseende för headern. På min index lade jag till en nav då jag sa att jag skulle göra det. Jag valde också att inte lägga till en circel i mitten. Anledningen är att jag inte såg poängen i det. När jag tänkte efter vad min nav skulle ha för funktion så kom jag på att menyn kan ligga där i. Så jag skapade en nav som ligger längs upp ovanpå min header. Sedan gjorde jag den helt transparante och gjorde den faderclassen till min class= "menu". Det jag gjorde för min layout idag var att jag anpassade en bild i ph till lämplig storlek. Idag har jag också gjort klart mina länkar till de andra sidorna. Jag lade de i menyn som omplanerat. Till sist idag försökte jag lägga till en bild i main delen av min meny som planerat. 
