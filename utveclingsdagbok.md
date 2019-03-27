@@ -1,4 +1,4 @@
-###19-03-27
+### 19-03-27
 #### Vad har jag gjort idag?  
 Idag har jag gjort klart min info.html och båda mina äventyr sidor. Under arbetet försökte jag jobba med semantisk HTML så mycket som möjligt för att förtydliga för mig själv och andra. 
 #### vilka problem stöte jag på?
