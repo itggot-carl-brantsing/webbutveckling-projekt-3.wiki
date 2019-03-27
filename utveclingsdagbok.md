@@ -1,3 +1,14 @@
+###19-03-27
+
+### 19-03-26
+#### Vad har jag gjort idag? 
+Idag har jag gjort klart min web.html och i princip min info.hmtl. Jag har photoshopat mina bilder som ska representera mina äventyr. Sedan har jag skapat två div class= "nav" under varje äventyr. Dessa kommer agera som namnskyltar eller pris på äventyret. Sedan har jag i princip gjort klart min info.html. Där har jag skapat de lådor som ska finnas i den, lagt till en footer och gjort den till lämplig storlek. 
+#### vilka problem stöte jag på?
+När jag skulle följa mina skisser så funkar inte riktigt konceptet med att ha % av allting, detta gav resultat som inte alls liknade det jag hade tänkt mig. Jag löste detta genom att pröva mig fram enligt mina erfarenheter med storlekar i pixlar och %. Till sist hittade jag lämpliga storlekar. Samma typ av problem stötte jag på med margin. För att centrera utan att förändra storleken på mina lådor satte jag margin auto istellet för "hårda" pixlar.
+#### Vad ska jag göra nästa gång? 
+Göra klart min info och båda mina äventyr sidor. 
+#### Vad ska jag tänka på tills nästa gång? 
+frågor hur fixar jag info.html hur fixar jag så att footer är stor på ena och liten på andra
 ### 19-03-22 
 ### Vad har jag gjort idag? 
 fixade snabbt mina innerindex lådor.
