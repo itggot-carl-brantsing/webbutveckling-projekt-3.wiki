@@ -1,5 +1,12 @@
 ###19-03-27
-
+#### Vad har jag gjort idag?  
+Idag har jag gjort klart min info.html och båda mina äventyr sidor. Under arbetet försökte jag jobba med semantisk HTML så mycket som möjligt för att förtydliga för mig själv och andra. 
+#### vilka problem stöte jag på?
+Problemet återstod från senaste gången. Jag var tuvungen att fixa så att mina lådor där mina bilder ska ligga i info.hmtl. Jag löste detta efter lite snack att jag var tvungen att skapa ett grid i ett grid. Så jag skapade en div som jag döpte till content och den omsluter alla bilderna i main. För fixa gridet sedan skrev jag in display: grid, grid-template-columns: auto auto och grid-template-rows: auto auto. Eftersom jag hade fyra stycken lade de sig två och två. Till problemet med footern så valde jag att efter lite tankegång så valde jag att istellet anpassa de andra då jag finner detta mer givande i slutändande och som talesättet "mer kött på benet" på varje sida. 
+#### Vad ska jag göra nästa gång? 
+Nästa är media curis och optimera alla bilder och lägga in dem. 
+#### Vad ska jag tänka på tills nästa gång?
+Tänka på vad jag ska skriva i föräldraclasses och vad som ska skrivas i barnclasses.
 ### 19-03-26
 #### Vad har jag gjort idag? 
 Idag har jag gjort klart min web.html och i princip min info.hmtl. Jag har photoshopat mina bilder som ska representera mina äventyr. Sedan har jag skapat två div class= "nav" under varje äventyr. Dessa kommer agera som namnskyltar eller pris på äventyret. Sedan har jag i princip gjort klart min info.html. Där har jag skapat de lådor som ska finnas i den, lagt till en footer och gjort den till lämplig storlek. 
@@ -8,7 +15,7 @@ När jag skulle följa mina skisser så funkar inte riktigt konceptet med att ha
 #### Vad ska jag göra nästa gång? 
 Göra klart min info och båda mina äventyr sidor. 
 #### Vad ska jag tänka på tills nästa gång? 
-frågor hur fixar jag info.html hur fixar jag så att footer är stor på ena och liten på andra
+frågor: hur fixar jag info.html hur fixar jag så att footer är stor på ena och liten på andra
 ### 19-03-22 
 ### Vad har jag gjort idag? 
 fixade snabbt mina innerindex lådor.
