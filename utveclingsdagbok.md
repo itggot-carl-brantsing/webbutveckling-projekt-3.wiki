@@ -1,3 +1,12 @@
+### 19-03-28
+#### Vad har jag gjort idag?  
+Idag har jag börjat med media curies. Jag har gjort klart min index.html. Behöver endast ändra bilder till lämplig pixelstorlek. 
+#### vilka problem stöte jag på?
+Problemet som jag stöte på var med menyn. Det delar upp sig i ett grid fel och ett position fel, fast de är lite beroende av varandra. Då menyn var tvungen att vara framme på desctop versionen så fick jag börja med att ta bort/stänga av lite kod. Den satt sig konstigt och länk iconerna vissade inte sig. Problemet vissade sig att vara position fixed gjorde så att flera lådor la sig på varandra. Första steget var att ta bort alla position fixed. Detta fixade länkarna men ett nytt problem skapades i mobil versionen funkade inte animationen. Då fick jag skapa en madia curie som gav vilkoret att när det är mobilstorlek ska position fixed aktiveras. För att lösa grid problemet (mina lådor la sig tillsammans med menu) så skapade jag ett grid i main med tre columer.
+#### Vad ska jag göra nästa gång? 
+Se till så att mina andra sidor ser ut som de ska och lägga in alla bilder (optimerade). 
+#### Vad ska jag tänka på tills nästa gång?
+Position är farligt som ger massor av svåra fel. 
 ### 19-03-27
 #### Vad har jag gjort idag?  
 Idag har jag gjort klart min info.html och båda mina äventyr sidor. Under arbetet försökte jag jobba med semantisk HTML så mycket som möjligt för att förtydliga för mig själv och andra. 
