@@ -1,9 +1,14 @@
+#### Vad blev jag stoltast över?
+Jag är stoltast över utseendet på min sida. Jag tycker att jag fick ihop det bra och så att det ser i alla fall lite ut som en riktig sida. Jag är också stolt över att jag lyckades fixa min menu till desctop, det var svårt.
+#### Vad var svårast?
+Svårast var grid och menu till desctop.
+#### Vilka förbättringar kan du göra?
+Grid. Om jag hade gjort ett bättre grid i början och hade bättre förståelse för grid så skulle omkodningen av mobil till desctop inte vara så svårt. 
 ### 19-03-29
 #### Vad har jag gjort idag?  
-Jag har gjort en favicon för min sida.Jag tänkte att eftersom jag inte kommer att vissa upp alla mina desctop versioner så försöker jag förbättra min mobil version. 
+Jag har gjort en favicon för min sida.Jag tänkte att eftersom jag inte kommer att vissa upp alla mina desctop versioner så försöker jag förbättra min mobil version. Jag gjorde foto optimering för desctop.
 #### vilka problem stöte jag på?
-#### Vad ska jag göra nästa gång? 
-#### Vad ska jag tänka på tills nästa gång?
+Inga problem idag förutom tid. Jag hann klart med min index.html för desctop men inte mer.
 ### 19-03-28
 #### Vad har jag gjort idag?  
 Idag har jag börjat med media curies, men jag hinner inte bli klar med min desctop version. Jag har gjort klart min index.html. Behöver endast ändra bilder till lämplig pixelstorlek. 
