@@ -1,6 +1,6 @@
 ### 19-03-29
 #### Vad har jag gjort idag?  
-Jag har gjort en favicon för min sida.Jag tänkte att eftersom jag inte kommer att vissa upp min desctop version så försöker jag förbättra min mobil version. 
+Jag har gjort en favicon för min sida.Jag tänkte att eftersom jag inte kommer att vissa upp alla mina desctop versioner så försöker jag förbättra min mobil version. 
 #### vilka problem stöte jag på?
 #### Vad ska jag göra nästa gång? 
 #### Vad ska jag tänka på tills nästa gång?
